@@ -20,7 +20,7 @@
     <input id="numInput" type="number" min="1" max="1000" class="design-format w-50"
            placeholder="Enter number of random users">
 
-    <div id="loadGif">
+    <div id="loadGif" style="display:none;">
       <img src="https://media4.giphy.com/media/WuyE7QLUATclSwHh3u/giphy.gif" 
            alt="Loading..." id="loadingGifCat">
     </div>
@@ -63,7 +63,7 @@
           <!--editable fields -->
           <form id="editForm">
             <div class="mb-2"><strong>Name:</strong> <input type="text" id="modalName" class="design-format"></div>
-            <div class="mb-2"><strong>Address:</strong> <input type="text" id="modalAddress" class="design-format"readonly</div>
+            <div class="mb-2"><strong>Address:</strong> <input type="text" id="modalAddress" class="design-format" readonly></div>
             <div class="mb-2"><strong>Email:</strong> <input type="text" id="modalEmail" class="design-format" readonly></div>
             <div class="mb-2"><strong>Phone Number:</strong> <input type="text" id="modalCell" class="design-format" readonly></div>
             <div class="mb-2"><strong>Telephone Number:</strong> <input type="text" id="modalPhone" class="design-format" readonly></div>
@@ -74,7 +74,7 @@
 
         <div class="modal-footer">
           <button id="deleteBtn" class="btn btn-danger">Delete</button>
-          <button id="editBtn" class="btn btn-primary" >Edit</button>
+          <button id="editBtn" class="btn btn-primary">Edit</button>
           <button id="saveBtn" class="btn btn-success">Save</button>
         </div>
       </div>

@@ -1,0 +1,26 @@
+{
+  "name": "assignment-01-yc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "randomNames.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lunalyna2/assignment-01_Venegas_.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Lunalyna2/assignment-01_Venegas_/issues"
+  },
+  "homepage": "https://github.com/Lunalyna2/assignment-01_Venegas_#readme",
+  "dependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

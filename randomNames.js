@@ -11,9 +11,9 @@ let selectedUserIndex = null;
 //track if we show first or last name
 let nameMode = "first";
 
-//fetch randomuser api and get random users, check error
+//fetch from your local API and get random users
 function fetchRandomUsers(num) {
-  return fetch(`https://randomuser.me/api/?results=${num}`)
+  return fetch(`http://localhost:3000/api?results=${num}`)
     .then(response => {
       if (!response.ok) {
         throw new Error(`API Error: ${response.status} ${response.statusText}`);
@@ -50,7 +50,7 @@ const deleteBtn = document.getElementById("deleteBtn");
 const editBtn = document.getElementById("editBtn");
 const saveBtn = document.getElementById("saveBtn");
 
-//clears list 
+//clears list + re-renders users
 function showUsers() {
   output.innerHTML = "";
 
@@ -72,7 +72,7 @@ function showUsers() {
   users.forEach((user, index) => {
     const displayName = nameMode === "first" ? user.name.first : user.name.last;
 
-    //shows the country part only
+    //shows only country
     let countryOnly = "";
     if (user.fullAddress) {
       const parts = user.fullAddress.split(",");
